@@ -598,6 +598,9 @@ export default function Home() {
             </button>
           ))}
         </nav>
+        <a className="nav-item" href="/activation-test" style={{ textDecoration: "none" }}>
+          <Target size={18} strokeWidth={1.9} /><span>Activation test</span>
+        </a>
         <div className="sidebar-section-heading">
           <span>YOUR COURSES</span>
           <button className="icon-button tiny" aria-label="Add a course" onClick={() => setCourseDialog(true)}><Plus size={16} /></button>
