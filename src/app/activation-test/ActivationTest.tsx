@@ -37,7 +37,7 @@ const sources = [
 
 // These balanced forms assess the same source-based skills with different cases and values.
 const preQuestions: Question[] = balanceChoices([
-  { prompt: "A condition affects 2% of a population. A test is 90% sensitive and 95% specific. About what share of positive results are true positives?", options: ["26.9%", "27.0%", "64.7%", "90.0%", "95.0%"], answer: 0 },
+  { prompt: "A condition affects 2% of a population. A test is 90% sensitive and 95% specific. About what share of positive results are true positives?", options: ["26.9%", "25.7%", "64.7%", "90.0%", "95.0%"], answer: 0 },
   { prompt: "A test has 84% sensitivity. Which statement does that support?", options: ["84% of people who test positive have the condition", "84% of people without the condition test negative", "84% of people with the condition test positive", "16% of all positive results are false", "The test is correct for 84% of everyone tested"], answer: 2 },
   { prompt: "A test's specificity is 92%. What is its false-positive rate among people without the condition?", options: ["8%", "92%", "12%", "88%", "20%"], answer: 0 },
   { prompt: "A positive result has LR+ = 4. Pretest odds are 1:9. What are the post-test odds?", options: ["4:9", "1:36", "4:5", "1:5", "5:4"], answer: 0 },
